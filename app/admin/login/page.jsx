@@ -14,7 +14,7 @@ export default async function LoginPage({ searchParams }) {
             <div className="w-full max-w-sm bg-white border border-slate-200 rounded-2xl p-8 shadow-sm">
                 <Logo href="/" />
                 <h1 className="text-xl font-semibold text-slate-800 mt-6">Staff sign in</h1>
-                <p className="text-sm text-slate-500">Back office for ICONIUM staff only.</p>
+                <p className="text-sm text-slate-500">Admin panel for ICONIUM staff only.</p>
                 <LoginForm next={sp.next?.startsWith('/admin') ? sp.next : '/admin'} />
             </div>
         </div>

@@ -1,6 +1,6 @@
 # ICONIUM — A DeGreat Communication Company
 
-A single-store e-commerce and retail management platform for a Nigerian smartphone, electronics and accessories business. It's built on the open-source GoCart template, which was turned from a multi-vendor UI demo into a working full-stack system.
+A single-store e-commerce and retail management platform built for a client, DeGreat Communication Company, a Nigerian smartphone, electronics and accessories business. It started from the open-source GoCart template, which had screens but no working system behind them, and was turned into a full-stack store with an admin panel.
 
 **Customers** browse a fast, SEO-friendly store, order without creating an account, pay by **bank transfer**, and upload their receipt on the site or send it on **WhatsApp**.
 **Staff** confirm payments, dispatch orders with **IMEI tracking**, record in-store sales, manage stock, suppliers and expenses, and see real revenue and profit.
@@ -17,7 +17,7 @@ A single-store e-commerce and retail management platform for a Nigerian smartpho
 - SEO: dynamic titles and descriptions, canonical URLs, sitemap.xml, robots.txt, Open Graph, schema.org (Organization, WebSite + SearchAction, Product/Offer, AggregateRating only from real reviews, BreadcrumbList), noindex on filtered URLs
 - Info pages: About, Contact, How to pay, Delivery & returns, Privacy (NDPA), Terms
 
-**Back office (`/admin`)**
+**Admin panel (`/admin`)**
 - Dashboard: revenue, net sales, gross and net profit, orders, AOV, customers, inventory value, low/out-of-stock counts, charts (sales and profit trend, payment methods, brands, categories, order status), date presets and comparison with the previous period
 - Orders: receipt review, **payment confirmation** (bank-verified), status workflow, **IMEI assignment on dispatch**, tracking refs, notes, cancellation, returns (restock or damaged), refunds, printable invoice/receipt
 - **In-store sale (POS)** for walk-in, phone and WhatsApp sales, with IMEI scanning
@@ -42,7 +42,7 @@ Requirements: Node.js 20+, a PostgreSQL database (a free [Neon](https://neon.tec
 npm install
 # edit .env.local: paste your DATABASE_URL / DATABASE_URL_UNPOOLED (see .env.example)
 npm run db:migrate
-npm run db:seed:demo      # roles, owner account, zones, categories + 25 sample products
+npm run db:seed:demo      # roles, owner account, zones, categories + a starter catalogue of 25 products
 npm run dev               # http://localhost:3000   admin: http://localhost:3000/admin
 ```
 Sign in at `/admin` with `SEED_OWNER_EMAIL` / `SEED_OWNER_PASSWORD` from `.env.local`.
@@ -51,7 +51,7 @@ Sign in at `/admin` with `SEED_OWNER_EMAIL` / `SEED_OWNER_PASSWORD` from `.env.l
 |---|---|
 | `npm run dev` / `build` / `start` | Develop / build / run production |
 | `npm run db:migrate` | Apply SQL migrations in `drizzle/` |
-| `npm run db:seed` / `db:seed:demo` | Seed base data / plus demo catalogue (safe to re-run) |
+| `npm run db:seed` / `db:seed:demo` | Seed base data / plus a starter catalogue (safe to re-run) |
 | `npm run db:generate` | Create a new migration after editing `lib/server/db/schema.js` |
 | `npm test` | Unit + integration tests (needs a PostgreSQL `TEST_DATABASE_URL`; the test database is reset each run) |
 | `npm run start:cpanel` | Start with `server.cjs` (cPanel/VPS) |
@@ -59,12 +59,12 @@ Sign in at `/admin` with `SEED_OWNER_EMAIL` / `SEED_OWNER_PASSWORD` from `.env.l
 ## Deploy
 See **[DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)**: Vercel + Neon + Blob (recommended, fully automatic migrations and seeding) or NairaHost/cPanel/VPS.
 
-**Before going live:** replace the placeholder bank account and WhatsApp number in **Admin → Store settings**.
+**Before taking orders:** set the shop's own bank account and WhatsApp number in **Admin → Store settings**.
 
 ## Project layout
 ```
-app/(public)/        storefront pages          app/admin/(panel)/   back-office pages
-app/api/v1/          REST API (92 endpoints)   components/          UI (components/admin = back office)
+app/(public)/        storefront pages          app/admin/(panel)/   admin panel pages
+app/api/v1/          REST API (92 endpoints)   components/          UI (components/admin = admin panel)
 lib/server/          db, auth, RBAC, services (business logic), validation, storage
 lib/                 shared helpers (money, Nigeria, permissions)   drizzle/   SQL migrations
 scripts/             migrate & seed            tests/               Vitest suites

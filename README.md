@@ -1,9 +1,29 @@
-# ICONIUM — A DeGreat Communication Company
+# ICONIUM — DeGreat Communication Company
 
 A single-store e-commerce and retail management platform built for a client, DeGreat Communication Company, a Nigerian smartphone, electronics and accessories business. It started from the open-source GoCart template, which had screens but no working system behind them, and was turned into a full-stack store with an admin panel.
 
 **Customers** browse a fast, SEO-friendly store, order without creating an account, pay by **bank transfer**, and upload their receipt on the site or send it on **WhatsApp**.
 **Staff** confirm payments, dispatch orders with **IMEI tracking**, record in-store sales, manage stock, suppliers and expenses, and see real revenue and profit.
+
+**Live demo:** [iconium-store-mu.vercel.app](https://iconium-store-mu.vercel.app)
+
+## Screenshots
+Click any image to see the full page. More are in [portfolio-screenshots](portfolio-screenshots/).
+
+### Storefront
+
+| | |
+|---|---|
+| **Homepage**<br>[![Homepage](portfolio-screenshots/previews/01-homepage.png)](portfolio-screenshots/01-homepage.png) | **Category page with filters**<br>[![Category page with filters](portfolio-screenshots/previews/03-smartphones.png)](portfolio-screenshots/03-smartphones.png) |
+| **Product page**<br>[![Product page](portfolio-screenshots/previews/22-product-detail.png)](portfolio-screenshots/22-product-detail.png) | **Order tracking**<br>[![Order tracking](portfolio-screenshots/previews/09-track-order.png)](portfolio-screenshots/09-track-order.png) |
+
+### Admin panel
+
+| | |
+|---|---|
+| **Dashboard**<br>[![Dashboard](portfolio-screenshots/previews/10-admin-dashboard.png)](portfolio-screenshots/10-admin-dashboard.png) | **Reports (profit & loss)**<br>[![Reports (profit & loss)](portfolio-screenshots/previews/15-admin-reports.png)](portfolio-screenshots/15-admin-reports.png) |
+| **Inventory**<br>[![Inventory](portfolio-screenshots/previews/13-admin-inventory.png)](portfolio-screenshots/13-admin-inventory.png) | **Orders**<br>[![Orders](portfolio-screenshots/previews/11-admin-orders.png)](portfolio-screenshots/11-admin-orders.png) |
+| **In-store sale (POS)**<br>[![In-store sale (POS)](portfolio-screenshots/previews/16-admin-pos.png)](portfolio-screenshots/16-admin-pos.png) | **Staff sign in**<br>[![Staff sign in](portfolio-screenshots/previews/04-admin-login.png)](portfolio-screenshots/04-admin-login.png) |
 
 ## Features
 
